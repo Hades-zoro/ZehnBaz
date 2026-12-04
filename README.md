@@ -1,0 +1,2 @@
+# ZehnBaz
+Persian Puzzle Game
